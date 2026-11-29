@@ -118,15 +118,24 @@ The application follows a complete machine learning workflow, starting with raw 
 
 Machine Learning Workflow
 
+
 flowchart LR
-    A[Load Dataset] --> B[Clean Data]
-    B --> C[Encode Labels]
-    C --> D[Train / Validation Split]
-    D --> E[Balance Data]
-    E --> F[Scale Features]
-    F --> G[Train SVM]
-    G --> H[Evaluate Model]
-    H --> I[Predict and Download]
+
+A[Load Dataset] --> B[Clean Data]
+
+B --> C[Encode Labels]
+
+C --> D[Train / Validation Split]
+
+D --> E[Balance Data]
+
+E --> F[Scale Features]
+
+F --> G[Train SVM]
+
+G --> H[Evaluate Model]
+
+H --> I[Predict and Download]
 
 Step-by-Step Process
 
@@ -159,16 +168,27 @@ The SVM model identifies patterns in the processed applicant data and uses them 
 
 📁 Project Structure
 
+
 Loan-Prediction-App/
+
 │
+
 ├── app.py                    # Main Streamlit application
+
 │
+
 ├── loan_data (1).csv         # Loan applicant dataset
+
 │
+
 ├── selected-1-1.webp         # Dashboard header image
+
 │
+
 ├── requirements.txt          # Project dependencies
+
 │
+
 └── README.md                 # Project documentation
 
 File and Folder Description
